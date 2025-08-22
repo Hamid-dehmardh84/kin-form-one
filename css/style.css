@@ -1,0 +1,81 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-container{
+    /* display: inline-block; */
+    /* display: flex; */
+    /* display: flex;
+    justify-content: center; */
+    background-color: rgba(34, 34, 49, 0.151);
+    height: 600px;
+    min-width:25vw;
+    max-width: 50vw;
+    transition-property: all;
+    transition-duration: 3s;
+    display: none;
+}
+/* .form-footer:hover */
+.form-container:hover{
+   
+    border-radius: 0px 0px 0px 30px ;
+    box-shadow:  blue 20px 20px 15px ;
+
+}
+.form-h{
+   height: 40px;
+   width: 40px;
+  /*  background-color: rgba(137, 43, 226, 0.219); */
+   margin-left: 43%; 
+  margin-right: 50%; 
+}
+.form-h2{
+    text-align: center;
+    height: 30px;
+   width: 200px;
+   background-color: rgba(137, 43, 226, 0.219);
+    margin-top: 28px;
+    margin-left: auto; 
+    margin-right: auto;
+}
+
+#email{
+
+    height: 35px;
+}
+
+.form-label{
+    display: none;
+}
+h1 {
+    display: none;
+}
+@media  screen and  ( max-width:470px){
+  body{
+    background-color: brown;
+  }
+}
+@media  screen and ( min-width:471px) and ( max-width:800px){
+  body{
+    background-color: rgb(42, 165, 69);
+  }
+  #omid h1{
+   display: block;
+  }
+  /* .form-container h2 {
+    display: block;
+
+  } */
+}
+@media  screen and ( min-width:801px) and  ( max-width:1400px){
+  body{
+    background-color: rgb(75, 42, 165);
+  }
+}
