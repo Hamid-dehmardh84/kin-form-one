@@ -3,40 +3,46 @@
     margin: 0px;
     box-sizing: border-box;
 }
-body{
-    height: 100vh;
+
+
+
+
+
+
+
+
+
+/* body{
+  background-color: rgba(47, 129, 54, 0.418);
+    height: 600px;
     display: flex;
     align-items: center;
     justify-content: center;
-}
-.form-container{
-    /* display: inline-block; */
-    /* display: flex; */
-    /* display: flex;
-    justify-content: center; */
+} */
+/* .form-container{
     background-color: rgba(34, 34, 49, 0.151);
-    height: 600px;
+    height: 100%;
     min-width:25vw;
     max-width: 50vw;
     transition-property: all;
     transition-duration: 3s;
     display: none;
-}
+} */
 /* .form-footer:hover */
-.form-container:hover{
+/* .form-container:hover{
    
     border-radius: 0px 0px 0px 30px ;
     box-shadow:  blue 20px 20px 15px ;
 
-}
-.form-h{
+} */
+/* .form-h{
    height: 40px;
    width: 40px;
-  /*  background-color: rgba(137, 43, 226, 0.219); */
+   background-color: rgba(137, 43, 226, 0.219);
    margin-left: 43%; 
   margin-right: 50%; 
-}
-.form-h2{
+} */
+/* .form-h2{
     text-align: center;
     height: 30px;
    width: 200px;
@@ -44,14 +50,12 @@ body{
     margin-top: 28px;
     margin-left: auto; 
     margin-right: auto;
-}
-
-#email{
+} */
+/* #email{
 
     height: 35px;
-}
-
-.form-label{
+} */
+/* .form-label{
     display: none;
 }
 #div-two h1{
@@ -59,7 +63,7 @@ body{
 }
 #div-two h2{
     color: #2361bd7c;
-}
+} */
 /* 
 @media  screen and  ( max-width:470px){
   body{

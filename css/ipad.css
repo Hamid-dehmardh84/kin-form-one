@@ -1,0 +1,9 @@
+  
+  @media  screen and ( min-width:470px) and ( max-width:800px){
+  body{
+    background-color: rgb(42, 165, 69);
+  }
+  #omid h1{
+   display: block;
+  }
+}
