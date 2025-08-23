@@ -1,0 +1,23 @@
+
+@media  screen and  ( max-width:470px){
+  body{
+    background-color: brown;
+  }
+}
+@media  screen and ( min-width:471px) and ( max-width:800px){
+  body{
+    background-color: rgb(42, 165, 69);
+  }
+  #omid h1{
+   display: block;
+  }
+  /* .form-container h2 {
+    display: block;
+
+  } */
+}
+@media  screen and ( min-width:801px) and  ( max-width:1400px){
+  body{
+    background-color: rgb(75, 42, 165);
+  }
+}

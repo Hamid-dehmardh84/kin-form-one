@@ -54,9 +54,13 @@ body{
 .form-label{
     display: none;
 }
-h1 {
-    display: none;
+#div-two h1{
+    color: pink;
 }
+#div-two h2{
+    color: #2361bd7c;
+}
+/* 
 @media  screen and  ( max-width:470px){
   body{
     background-color: brown;
@@ -69,13 +73,13 @@ h1 {
   #omid h1{
    display: block;
   }
-  /* .form-container h2 {
+   .form-container h2 {
     display: block;
 
-  } */
+  } 
 }
 @media  screen and ( min-width:801px) and  ( max-width:1400px){
   body{
     background-color: rgb(75, 42, 165);
   }
-}
+} */
